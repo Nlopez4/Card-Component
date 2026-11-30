@@ -1,4 +1,4 @@
-@layer reset, base, typography, components;
+@layer reset, base, typography, components, utilities; 
 
 @layer reset {
   /* Box sizing rules */
@@ -72,7 +72,7 @@
     --fs-300: 0.8125rem;
     --fs-200: 0.75rem;
     }
-    
+
     body {
         background-color: var(--clr-cream);
     }
@@ -115,4 +115,16 @@
 }
 
 @layer components {
+}
+
+@layer utilities {
+    .visually-hidden { /* visually hidden but still accessible to screen readers */
+        clip: rect(0 0 0 0);
+        clip-path: inset(50%);
+        height: 1px;
+        overflow: hidden;
+        position: absolute;
+        white-space: nowrap;
+        width: 1px;
+  }
 }
