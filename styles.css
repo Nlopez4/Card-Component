@@ -51,12 +51,12 @@
 @layer base {
   :root {
     /* using for best practice, but would be better to use when having multiple colors of the same type*/
-    --clr-cream: hsl(30°, 38%, 92%);
-    --clr-white: hsl(0°, 0%, 100%);
-    --clr-black: hsl(212°, 21%, 14%);
-    --clr-grey: hsl(228°, 12%, 48%) %;
-    --clr-green-light: hsl(158°, 36%, 37%);
-    --clr-green-dark: hsl(158°, 42%, 18%)''
+    --clr-cream: hsl(30, 38%, 92%);
+    --clr-white: hsl(0, 0%, 100%);
+    --clr-black: hsl(212, 21%, 14%);
+    --clr-grey: hsl(228, 12%, 48%);
+    --clr-green-light: hsl(158, 36%, 37%);
+    --clr-green-dark: hsl(158, 42%, 18%);
     
     /* Font families */
     --ff-primary: "Montserrat", sans-serif;
@@ -78,6 +78,20 @@
     }
 
     @media (width > 760px) {
+    }
+
+    .wrapper {
+       background-color: var(--clr-white); 
+       margin-inline: auto;
+       box-sizing: content-box;
+
+       &[data-width="wide"] {
+        max-width: 600px;
+       }
+
+       &[data-width="narrow"] {
+        max-width: 375px;
+       }
     }
 }
 
